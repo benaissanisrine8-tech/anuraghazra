@@ -1,45 +1,50 @@
-<p align="center"><a href="https://anuraghazra.github.io"><img width="80%" alt="Hello, I'm Anurag. I do open source!" src="./assets/gh-readme-header.png" /></a></p>
+<h1 align="center">Hi there, I'm Nisrine 👋</h1>
 
-<br />
+<h3 align="center">🎓 Digital Infrastructure Student | Networking & Cybersecurity Enthusiast</h3>
 
-I'm a self-taught passionate FrontEnd developer from India 🇮🇳
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Infrastructure+Digitale+Student;Learning+Networking+%26+Cybersecurity;Building+my+IT+skills+every+day!" />
+</p>
 
-**About me**
+<br>
 
-- 💼 FrontEnd Engineer at [Razorpay](http://razorpay.com/)
+### 👩‍💻 About Me
 
-- 📈 Built github-readme-stats, verlyjs and more, **50m+** hits • **50K** stars on GitHub
+- 🎓 I'm currently studying **1st Year Infrastructure Digitale at OFPPT**.
+- 🌐 Interested in **Computer Networks and Network Administration**.
+- 🔐 Passionate about **Cybersecurity and Information Technology**.
+- 🐧 Learning Linux, Windows and System Administration.
+- 💻 Practicing with Cisco Packet Tracer and Virtual Machines.
+- 🚀 Always learning, improving and exploring new technologies.
 
-- ❤️ I love writing TypeScript, and building fun experiments on type-level
+### 🛠️ Technologies & Tools
 
-- 💬 Ask me about anything [here](https://github.com/anuraghazra/anuraghazra/issues)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,powershell,bash,cisco,git,github,vscode" />
+</p>
 
-<code><img height="20" alt="javascript" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" alt="typescript" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png"></code>
-<code><img height="20" alt="react" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" alt="graphql" src="https://raw.githubusercontent.com/github/explore/5c058a388828bb5fde0bcafd4bc867b5bb3f26f3/topics/graphql/graphql.png"></code>
-<code><img height="20" alt="nodejs" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>    
+### 📚 Currently Learning
 
+- 🌐 Networking & IP Addressing
+- 🔀 VLAN, Routing & Switching
+- 🐧 Linux Administration
+- 💻 Windows & PowerShell
+- 🔐 Cybersecurity Fundamentals
+- 🖥️ Virtualization (VMware & Proxmox)
 
-| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=anuraghazra&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Anurag's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=compact&theme=buefy&hide_border=true" /></a> |
-| ------------- | ------------- |
+### 📊 GitHub Statistics
 
-#### Top Repositories
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
+### 🎯 My Goal
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=github-readme-stats&theme=buefy" />
-</a>
-<a href="https://github.com/anuraghazra/anuraghazra.github.io">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=anuraghazra.github.io&theme=buefy" />
-</a>
+To become a skilled IT professional, develop my technical knowledge, and build projects that help me grow in the world of networking and cybersecurity.
 
-<br />
-<br />
+---
 
-<a href="https://twitter.com/anuraghazru">
-  <img align="right" alt="Anurag Hazra | Twitter" width="21px" src="https://raw.githubusercontent.com/anuraghazra/anuraghazra/master/assets/twitter.svg" />
-</a>
-<a href="https://codesandbox.io/u/anuraghazra">
-  <img align="right" alt="Anurag Hazra | CodeSandbox" width="20px" src="https://raw.githubusercontent.com/anuraghazra/anuraghazra/master/assets/codesandbox.svg" />
-</a>
+<p align="center">
+  💙 <b>Learning today, building tomorrow.</b> 🚀
+</p>
