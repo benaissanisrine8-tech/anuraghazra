@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://github.com/benaissanisrine8">
-    <img width="80%" alt="Nisrine GitHub Profile" src="./assets/gh-readme-header.png" />
+  <a href="https://github.com/benaissanissrine8">
+    <img width="80%" alt="Hello, I'm Nisrine!" src="./assets/gh-readme-header.png" />
   </a>
 </p>
 
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=blue&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=benaissanissrine8&label=Profile%20Views&color=blue&style=flat-square" />
 </p>
 
 I'm a passionate **Digital Infrastructure Student** from Morocco 🇲🇦
@@ -28,7 +28,7 @@ I'm a passionate **Digital Infrastructure Student** from Morocco 🇲🇦
 <br />
 
 <p align="center">
-  <img width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+  <img width="300" alt="Girl coding at computer" src="https://media.giphy.com/media/13HgwGsBET2WJO/giphy.gif" />
 </p>
 
 ### **Technologies & Tools**
@@ -56,28 +56,4 @@ I'm a passionate **Digital Infrastructure Student** from Morocco 🇲🇦
 ### **GitHub Statistics**
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME/github-readme-stats">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" />
-  </a>
-  <a href="https://github.com/YOUR_USERNAME/github-readme-stats">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=buefy&hide_border=true" />
-  </a>
-</p>
-
-<br />
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=buefy&hide_border=true" />
-</p>
-
-### **My Goal**
-
-To become a skilled IT professional, develop my technical knowledge, and build projects in Networking and Cybersecurity.
-
-<p align="center">
-  <i>"Learning today, building tomorrow." 🚀</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
-</p>
+  <a href="https://github.com/anur
